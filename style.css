@@ -66,6 +66,11 @@ body{
     transition: background 0.2s ease;   
 }
 
+.podcast a{
+    text-decoration: none;
+    color: #000;
+}
+
 .playlist button:hover, .podcast button:hover{
     background-color: #f0f0f0;
 }
@@ -151,4 +156,30 @@ h2{
     font-size: 22px;
     font-weight: bold;
     margin-bottom: 20px;
+}
+
+a {
+    color: white;
+}
+
+.artista{
+    text-align: center;
+    font-family: 'Inter', sans-serif;
+    color: white;
+}
+
+.artista h3{
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.artista p{
+    margin-top: 4px;
+    font-size: 14px;
+    color: rgb(179, 179, 179);
+    letter-spacing: -0.2px;
 }
